@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio — Alex Rivera. Browse design projects and view detailed case study summaries for creative work and digital applications." />
+  <title>Portfolio — Alex Rivera</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">AR</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu">Menu</button>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Selected projects</h1>
+        <p class="section-text">A curated selection of work with strong visual direction, functional interfaces, and thoughtful storytelling.</p>
+      </section>
+
+      <section class="portfolio-grid">
+        <article class="portfolio-card" data-project="project-1">
+          <img src="assets/images/project-1.svg" alt="Tourism Booking Web App placeholder" />
+          <div class="portfolio-copy">
+            <h2>Tourism Booking Web App</h2>
+            <p>Booking and payment system for curated travel experiences with calendar selection and destination previews.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-project="project-2">
+          <img src="assets/images/project-2.svg" alt="Bitcoin Generator App placeholder" />
+          <div class="portfolio-copy">
+            <h2>Bitcoin Generator App</h2>
+            <p>Cybersecurity-focused interface for a payment solution that creates QR codes for cryptocurrency distribution.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed to help hiring teams review work quickly and clearly.</p>
+      <a class="back-to-top" href="#top">Back to top</a>
+    </footer>
+  </div>
+
+  <div class="project-modal" hidden>
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close project details">×</button>
+      <div class="modal-content"></div>
+    </div>
+  </div>
+
+  <div class="mobile-menu" hidden>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
